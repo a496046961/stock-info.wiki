@@ -1,4 +1,4 @@
-Welcome to the stock-info wiki!
+
 name  完整或缩写的文本工具名称。
 
 timact 更新记录中某个或多个字段的时间，最好基于源提要时间。 哪个字段导致此时间戳更新取决于仪器。
