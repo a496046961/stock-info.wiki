@@ -1,5 +1,6 @@
 示例：
- https://kline.pinkapi.net/kline/getKline?token={token}&code=ARCI&period=1D&startTime=1684252800000&endTime=1684684800000
+ https://kline.pinkapi.net/kline/getKline?token={token}&code=ARCI&period=1D&startTime=1684252800000&endTime=1684684800000&market=US
+https://kline.pinkapi.net/kline/getKline?token={token}&code=AAPL&period=T1M&startTime=1686500580000&endTime=1686500580000&market=HK
 
 ## 获取k线数据
 ###   get请求
@@ -33,6 +34,8 @@
   startTime：开始的时间戳
 
   endTime：结束的时间戳
+
+  market: 市场
 
 2. 示例
   https://kline.pinkapi.net/kline/getKline?token={token}&code={股票代码}&period={period}&startTime={startTime}&endTime={endTime}
