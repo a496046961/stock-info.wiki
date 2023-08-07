@@ -6,20 +6,34 @@
 ###   url: https://kline.pinkapi.net/kline/getKline
 
 1.  参数：
-   token必填
+    token必填
+
    code：股票代码
+
   period：1D:天,
+
     1W:周，
+
     1M:月，
+
     3M：三月，
+
     1Y：年，
+
     T1M:一分钟
+
     T5M:五分钟
+
     T10M:十分钟
+
     T30M: 三十分钟
+
     T1H:一小时
+
   startTime：开始的时间戳
+
   endTime：结束的时间戳
+
 2. 示例
   https://kline.pinkapi.net/kline/getKline?token={token}&code={股票代码}&period={period}&startTime={startTime}&endTime={endTime}
 
