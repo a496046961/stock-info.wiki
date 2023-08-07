@@ -1,6 +1,7 @@
 示例：
  https://kline.pinkapi.net/kline/getKline?token={token}&code=ARCI&period=1D&startTime=1684252800000&endTime=1684684800000&market=US
-https://kline.pinkapi.net/kline/getKline?token={token}&code=AAPL&period=T1M&startTime=1686500580000&endTime=1686500580000&market=HK
+
+https://kline.pinkapi.net/kline/getKline?token={token}&code=0700&period=T1M&startTime=1686500580000&endTime=1686500580000&market=HK
 
 ## 获取k线数据
 ###   get请求
