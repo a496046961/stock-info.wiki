@@ -50,7 +50,7 @@ VWAP_VOL:	Volume for calculation of Volume Weighted Average Price
 
 OPEN_PRC:	今日开盘价Today's opening price or value. The source of this field depends upon the market and instrument type.
 
-TRNOVR_UNS:	The unscaled turnover value (summation of the value of all trades during the market day) for a particular instrument. Sum of Traded Vol*Price
+TRNOVR_UNS:	The unscaled turnover value (summation of the value of all trades during the market day) for a particular instrument. Sum of Traded Vol*Price --- 成交额
 
 TRD_STATUS:	Instrument Trading Status, which includes trade halts or suspensions.
 
@@ -58,7 +58,7 @@ LOW_1:	        今日最低价Today's lowest transaction value.
 
 NAVALUE:	        Previous day net asset value of mutual fund.
 
-TRDPRC_1:	最近第1个成交价Last trade price or value.
+TRDPRC_1:	最近第1个成交价Last trade price or value----收盘价.
 
 HIGH_1:	        今日最高价Today's highest transaction value.
 
