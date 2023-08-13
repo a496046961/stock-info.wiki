@@ -12,7 +12,9 @@ https://kline.pinkapi.net/kline/getKline?token={token}&code=0700&period=T1M&star
 
    code：股票代码
 
-  period：1D:天,
+  period：
+
+    1D:天,
 
     1W:周，
 
@@ -66,11 +68,11 @@ HIGH_1:	        今日最高价Today's highest transaction value.
 
 VWAP:	        Volume Weighted Average Price
 
-ASK:	        ASK价格 Latest Ask Price (price offering to sell)
+ASK:	        ASK价格 Latest Ask Price (price offering to sell) 
 
 BID:	        BID价格 Latest Bid Price (price willing to buy)
 
-ACVOL_UNS:	Unscaled accumulated number of shares, lots or contracts traded according to the market convention
+ACVOL_UNS:	Unscaled accumulated number of shares, lots or contracts traded according to the market convention  --成交量
 
 VWAP_OPEN:	Today's first VWAP Price
 
