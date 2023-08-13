@@ -44,7 +44,9 @@ https://kline.pinkapi.net/kline/getKline?token={token}&code=0700&period=T1M&star
 **当period 是T1M、T5M、T10M、T30M、T1H 情况下startTime和endTime不能超过五天天**
 
 3. 返回的对象数据字段意思：
-  DATE:	        TRADE_DATE 交易日期
+  DATE:	        TRADE_DATE 交易日期 ** 注意：这个时间是UTC0时间**
+
+  timestamp：是按DATE转化成时间戳，并带时区转化的，美国纳斯达克用：UTC-4时区，泰国：UTC+7，韩国、香港、马来西亚、菲律宾、越南：UTC+8，
 
 VWAP_VOL:	Volume for calculation of Volume Weighted Average Price
 
