@@ -68,7 +68,7 @@ HIGH_1:	        今日最高价Today's highest transaction value.
 
 VWAP:	        Volume Weighted Average Price
 
-ASK:	        ASK价格 Latest Ask Price (price offering to sell) 
+ASK:	        ASK价格 Latest Ask Price (price offering to sell)  -- 如果TRDPRC_1没有值，这个值为收盘价
 
 BID:	        BID价格 Latest Bid Price (price willing to buy)
 
