@@ -92,7 +92,8 @@ ASK_HIGH_1:	Today's highest ask price
 
 ASK_LOW_1:	Today's lowest ask price
 
-
+这个是富图牛牛和本接口数据对比
+![1691935984214](https://github.com/a496046961/stock-info/assets/21098268/95747fd5-11b7-468b-ab74-103a1132140d)
 
 
 
