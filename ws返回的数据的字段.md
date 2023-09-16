@@ -1,3 +1,5 @@
+链接： wss://ws.pinkapi.net/ws/{token}
+
 
 name  完整或缩写的文本工具名称（股票名称）。
 
